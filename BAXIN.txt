@@ -1,0 +1,7 @@
+1) Bu qovluğu Antigravity-də açın (File > Open Folder).
+2) Terminal > New Terminal, sonra:  npm install
+3) Sonra:  npm start
+4) Brauzerdə açın:  http://localhost:3000
+
+API açarı MƏCBUR DEYİL. Açar olmasa tətbiq yerli cavablarla və brauzer səsi ilə işləyir.
+Açar əlavə etmək istəsəniz, .env faylında GEMINI_API_KEY= sətrinin sonuna yazın (başqa yerə yox).
